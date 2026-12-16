@@ -1,0 +1,23 @@
+# build / signing artifacts
+*.apk
+# keep the prebuilt release APK published with the repository
+!apk/XSave-v2.1.apk
+*.idsig
+*.aab
+*.jks
+*.keystore
+xsaver-release.jks
+
+# local build outputs
+build/
+out/
+tests/out/
+local.properties
+.idea/
+*.iml
+.gradle/
+
+# editors / OS
+.DS_Store
+Thumbs.db
+*.swp
