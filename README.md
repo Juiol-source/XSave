@@ -2,7 +2,7 @@
   <img src="docs/icon.png" width="132" alt="X存（XSave）App 图标">
   <h1>X存 · XSave</h1>
   <p><strong>把 X（Twitter）上的视频和 GIF，轻轻一点，存进手机相册。</strong></p>
-  <p>一款轻量、开源的 Android 视频 / GIF 保存工具</p>
+  <p>一款轻量、开源的 Android X（Twitter）视频 / GIF 保存工具</p>
 
   <p>
     <a href="../../releases/latest"><img src="https://img.shields.io/badge/Download-APK-8B5CF6?style=for-the-badge&logo=android&logoColor=white" alt="下载 APK"></a>
